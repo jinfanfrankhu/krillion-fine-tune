@@ -28,3 +28,45 @@ df['reward'] = df['tier'].map(rewardMap).fillna(0.0)
 
 food = df[df['category'] == 'Food & Drink']
 restOfData = df[df['category'] != 'Food & Drink']
+
+
+
+SYSTEM_PROMPT = "You are playing Krillion. You will be given a question. Answer the question and try to pick niche answers that are less well-known. More niche answers will be scored higher, and vice versa. Reply with only one answer."
+N_PER_PROMPT = 25
+SEED = 1
+
+# format messages in qwenfriendly json
+def toMessages(prompt, answer=None):
+    messages = [
+        {"role": "system", "content": SYSTEM_PROMPT},
+        {"role": "user", "content": prompt},
+    ]
+    if answer is not None:
+        messages.append({"role": "assistant", "content": answer})
+    return messages
+
+# shuffle so head() takes a random N from each prompt
+trainPool = restOfData[restOfData['tier'].isin(['krillion', 'deepcut'])]
+trainSample = trainPool.sample(frac=1, random_state=SEED).groupby('prompt').head(N_PER_PROMPT)
+
+train = pd.DataFrame({
+    "messages": [toMessages(p, a) for p, a in zip(trainSample['prompt'], trainSample['answer'])]
+})
+
+# same thing for evals except no answers are provided
+evalPromptList = sorted(food['prompt'].unique())
+evalPrompts = pd.DataFrame({
+    "prompt": evalPromptList,
+    "messages": [toMessages(p) for p in evalPromptList],
+})
+evalAnswers = food[['prompt', 'answer', 'cleanedAnswer', 'tier', 'reward']]
+
+# make sure no prompts in training leak into evals
+assert set(trainSample['prompt']).isdisjoint(evalPromptList), "train/eval prompt overlap"
+
+train.to_json("data/train.jsonl", orient="records", lines=True, force_ascii=False)
+evalPrompts.to_json("data/eval_prompts.jsonl", orient="records", lines=True, force_ascii=False)
+evalAnswers.to_json("data/eval_answers.jsonl", orient="records", lines=True, force_ascii=False)
+
+print(f"train: {len(train)} examples from {trainSample['prompt'].nunique()} prompts")
+print(f"eval:  {len(evalPrompts)} prompts, {len(evalAnswers)} accepted answers")

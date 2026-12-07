@@ -4,3 +4,4 @@ outputs/*.safetensors
 __pycache__/
 .ipynb_checkpoints/
 data/krillion-answers/
+.vscode/*
