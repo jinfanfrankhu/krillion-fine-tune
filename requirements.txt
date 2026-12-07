@@ -1,0 +1,7 @@
+pandas
+transformers
+trl
+peft
+datasets
+accelerate
+torch
