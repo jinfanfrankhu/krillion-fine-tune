@@ -1,3 +1,5 @@
+import random
+
 import pandas as pd
 df = pd.read_json("data/krillion-answers.jsonl.gz", lines=True)
 df = df[df['mode'] == "daily"]
@@ -45,13 +47,23 @@ def toMessages(prompt, answer=None):
         messages.append({"role": "assistant", "content": answer})
     return messages
 
+#hold some non food prompts for evals, so that we can compare between food and non-food prompts to see if the model does better on non-food
+nonFoodPromptList = sorted(restOfData['prompt'].unique())
+random.seed(SEED)
+random.shuffle(nonFoodPromptList)
+heldNonFoodListPrompts = nonFoodPromptList[:30]
+restOfPrompts = nonFoodPromptList[30:]
+trainRows = restOfData[~restOfData['prompt'].isin(heldNonFoodListPrompts)]
+heldNonFoodRows = restOfData[restOfData['prompt'].isin(heldNonFoodListPrompts)]
+
 # shuffle so head() takes a random N from each prompt
-trainPool = restOfData[restOfData['tier'].isin(['krillion', 'deepcut'])]
+trainPool = trainRows[trainRows['tier'].isin(['krillion', 'deepcut'])]
 trainSample = trainPool.sample(frac=1, random_state=SEED).groupby('prompt').head(N_PER_PROMPT)
 
 train = pd.DataFrame({
     "messages": [toMessages(p, a) for p, a in zip(trainSample['prompt'], trainSample['answer'])]
 })
+
 
 # same thing for evals except no answers are provided
 evalPromptList = sorted(food['prompt'].unique())
@@ -61,12 +73,26 @@ evalPrompts = pd.DataFrame({
 })
 evalAnswers = food[['prompt', 'answer', 'cleanedAnswer', 'tier', 'reward']]
 
+#do the same thing for non food
+heldNonFoodListPrompts = sorted(heldNonFoodRows['prompt'].unique())
+heldNonFoodPrompts = pd.DataFrame({
+    "prompt": heldNonFoodListPrompts,
+    "messages": [toMessages(p) for p in heldNonFoodListPrompts],
+})
+heldNonFoodAnswers = heldNonFoodRows[['prompt', 'answer', 'cleanedAnswer', 'tier', 'reward']]
+
 # make sure no prompts in training leak into evals
 assert set(trainSample['prompt']).isdisjoint(evalPromptList), "train/eval prompt overlap"
+assert set(trainSample['prompt']).isdisjoint(heldNonFoodListPrompts), "train/held non-food prompt overlap"
 
 train.to_json("data/train.jsonl", orient="records", lines=True, force_ascii=False)
 evalPrompts.to_json("data/eval_prompts.jsonl", orient="records", lines=True, force_ascii=False)
 evalAnswers.to_json("data/eval_answers.jsonl", orient="records", lines=True, force_ascii=False)
+heldNonFoodPrompts.to_json("data/held_non_food_prompts.jsonl", orient="records", lines=True, force_ascii=False)
+heldNonFoodAnswers.to_json("data/held_non_food_answers.jsonl", orient="records", lines=True, force_ascii=False)
+
 
 print(f"train: {len(train)} examples from {trainSample['prompt'].nunique()} prompts")
 print(f"eval:  {len(evalPrompts)} prompts, {len(evalAnswers)} accepted answers")
+print(f"held non-food:  {len(heldNonFoodPrompts)} prompts, {len(heldNonFoodAnswers)} accepted answers")
+print(heldNonFoodRows.groupby('category')['prompt'].nunique())
