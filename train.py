@@ -4,7 +4,7 @@ from peft import LoraConfig
 from trl import SFTTrainer
 from trl import SFTConfig
 
-test = True
+test = False
 
 with open("data/train.jsonl", "r", encoding="utf-8") as f:
     data = f.readlines()
@@ -36,23 +36,23 @@ lora_config = LoraConfig(
     task_type = "CAUSAL_LM"
 )
 config = SFTConfig(
-    output_dir="/workspace",
+    output_dir="/workspace/checkpoints",
     num_train_epochs=1,
     learning_rate=2e-4,
     per_device_train_batch_size=16,
     bf16=True,
-    max_length = 128,
+    max_length = 256,
     logging_steps=20,
     report_to="none"
 )
 if test:
     config = SFTConfig(
-        output_dir="/workspace",
+        output_dir="/workspace/checkpoints",
         num_train_epochs=1,
         learning_rate=2e-4,
         per_device_train_batch_size=16,
         bf16=True,
-        max_length = 128,
+        max_length = 256,
         logging_steps=20,
         max_steps=20,
         report_to="none"

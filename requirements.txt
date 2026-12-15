@@ -1,9 +1,7 @@
-pandas
-transformers
-trl
-peft
-datasets
-accelerate
-torch
-json
-random
+pandas==3.1.2
+transformers==5.27.1
+trl==1.20.0
+peft==0.22.0
+datasets==5.2.0
+accelerate==1.16.0
+torch==2.15.0
