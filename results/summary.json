@@ -1,0 +1,110 @@
+{
+  "base/food": {
+    "numPrompts": 115,
+    "numSamples": 1150,
+    "meanReward": 0.09565217391304348,
+    "foundRate": 0.4539130434782609,
+    "nicheRate": 0.03826086956521739,
+    "notFoundRate": 0.5460869565217391,
+    "formatOkRate": 0.9991304347826087,
+    "meanUniquePerPrompt": 0.5965217391304347
+  },
+  "base/heldNonFood": {
+    "numPrompts": 30,
+    "numSamples": 300,
+    "meanReward": 0.17,
+    "foundRate": 0.5566666666666666,
+    "nicheRate": 0.06333333333333334,
+    "notFoundRate": 0.44333333333333336,
+    "formatOkRate": 1.0,
+    "meanUniquePerPrompt": 0.5033333333333333
+  },
+  "base/longform": {
+    "meanTokens": 454.0,
+    "hitEosRate": 0.47619047619047616
+  },
+  "checkpoint_500/food": {
+    "numPrompts": 115,
+    "numSamples": 1150,
+    "meanReward": 0.07,
+    "foundRate": 0.18608695652173912,
+    "nicheRate": 0.035652173913043476,
+    "notFoundRate": 0.8139130434782609,
+    "formatOkRate": 1.0,
+    "meanUniquePerPrompt": 0.951304347826087
+  },
+  "checkpoint_500/heldNonFood": {
+    "numPrompts": 30,
+    "numSamples": 300,
+    "meanReward": 0.13833333333333334,
+    "foundRate": 0.31333333333333335,
+    "nicheRate": 0.08333333333333333,
+    "notFoundRate": 0.6866666666666666,
+    "formatOkRate": 1.0,
+    "meanUniquePerPrompt": 0.9233333333333333
+  },
+  "checkpoint_1000/food": {
+    "numPrompts": 115,
+    "numSamples": 1150,
+    "meanReward": 0.07652173913043478,
+    "foundRate": 0.2,
+    "nicheRate": 0.03826086956521739,
+    "notFoundRate": 0.8,
+    "formatOkRate": 0.9991304347826087,
+    "meanUniquePerPrompt": 0.9565217391304348
+  },
+  "checkpoint_1000/heldNonFood": {
+    "numPrompts": 30,
+    "numSamples": 300,
+    "meanReward": 0.13833333333333334,
+    "foundRate": 0.31666666666666665,
+    "nicheRate": 0.07,
+    "notFoundRate": 0.6833333333333333,
+    "formatOkRate": 1.0,
+    "meanUniquePerPrompt": 0.92
+  },
+  "checkpoint_1102/food": {
+    "numPrompts": 115,
+    "numSamples": 1150,
+    "meanReward": 0.07739130434782608,
+    "foundRate": 0.20434782608695654,
+    "nicheRate": 0.04434782608695652,
+    "notFoundRate": 0.7956521739130434,
+    "formatOkRate": 1.0,
+    "meanUniquePerPrompt": 0.9539130434782609
+  },
+  "checkpoint_1102/heldNonFood": {
+    "numPrompts": 30,
+    "numSamples": 300,
+    "meanReward": 0.16166666666666665,
+    "foundRate": 0.35333333333333333,
+    "nicheRate": 0.1,
+    "notFoundRate": 0.6466666666666666,
+    "formatOkRate": 1.0,
+    "meanUniquePerPrompt": 0.91
+  },
+  "final/food": {
+    "numPrompts": 115,
+    "numSamples": 1150,
+    "meanReward": 0.09347826086956522,
+    "foundRate": 0.23043478260869565,
+    "nicheRate": 0.04608695652173913,
+    "notFoundRate": 0.7695652173913043,
+    "formatOkRate": 1.0,
+    "meanUniquePerPrompt": 0.9443478260869564
+  },
+  "final/heldNonFood": {
+    "numPrompts": 30,
+    "numSamples": 300,
+    "meanReward": 0.15666666666666668,
+    "foundRate": 0.33,
+    "nicheRate": 0.08666666666666667,
+    "notFoundRate": 0.67,
+    "formatOkRate": 1.0,
+    "meanUniquePerPrompt": 0.9233333333333333
+  },
+  "final/longform": {
+    "meanTokens": 116.57142857142857,
+    "hitEosRate": 1.0
+  }
+}

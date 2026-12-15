@@ -1,0 +1,300 @@
+{"prompt": "Name a Greek god or goddess", "answer": "Rhadamanthus", "cleanedAnswer": "rhadamanthus", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a Greek god or goddess", "answer": "Hemera", "cleanedAnswer": "hemera", "tier": "deepcut", "reward": 1.0, "found": true, "niche": true, "formatOk": true}
+{"prompt": "Name a Greek god or goddess", "answer": "Hekate", "cleanedAnswer": "hekate", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a Greek god or goddess", "answer": "Methenô", "cleanedAnswer": "metheno", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a Greek god or goddess", "answer": "Phanes", "cleanedAnswer": "phanes", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a Greek god or goddess", "answer": "Drama", "cleanedAnswer": "drama", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a Greek god or goddess", "answer": "Hemera", "cleanedAnswer": "hemera", "tier": "deepcut", "reward": 1.0, "found": true, "niche": true, "formatOk": true}
+{"prompt": "Name a Greek god or goddess", "answer": "Aeëtes", "cleanedAnswer": "aeetes", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a Greek god or goddess", "answer": "Penthesileia", "cleanedAnswer": "penthesileia", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a Greek god or goddess", "answer": "Ceto", "cleanedAnswer": "ceto", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a Sesame Street character", "answer": "Gummy Worm", "cleanedAnswer": "gummy worm", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a Sesame Street character", "answer": "Lizzy Bear", "cleanedAnswer": "lizzy bear", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a Sesame Street character", "answer": "Doggie", "cleanedAnswer": "doggie", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a Sesame Street character", "answer": "Carmen Sandiego", "cleanedAnswer": "carmen sandiego", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a Sesame Street character", "answer": "Freddy Frog", "cleanedAnswer": "freddy frog", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a Sesame Street character", "answer": "Ragtag", "cleanedAnswer": "ragtag", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a Sesame Street character", "answer": "Gordon", "cleanedAnswer": "gordon", "tier": "schooler", "reward": 0.0, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a Sesame Street character", "answer": "Fonzie", "cleanedAnswer": "fonzie", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a Sesame Street character", "answer": "Carmen", "cleanedAnswer": "carmen", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a Sesame Street character", "answer": "Elmo's mom", "cleanedAnswer": "elmo s mom", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a block in Minecraft", "answer": "Cobblestone Stairs", "cleanedAnswer": "cobblestone stairs", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a block in Minecraft", "answer": "Lilac Wool", "cleanedAnswer": "lilac wool", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a block in Minecraft", "answer": "Pumpkin Jack-O-Lantern", "cleanedAnswer": "pumpkin jack o lantern", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a block in Minecraft", "answer": "Wool", "cleanedAnswer": "wool", "tier": "schooler", "reward": 0.0, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a block in Minecraft", "answer": "Magma Stone", "cleanedAnswer": "magma stone", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a block in Minecraft", "answer": "Soul Sand", "cleanedAnswer": "soul sand", "tier": "schooler", "reward": 0.0, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a block in Minecraft", "answer": "Glowstone Block", "cleanedAnswer": "glowstone block", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a block in Minecraft", "answer": "Pumpkin Block", "cleanedAnswer": "pumpkin block", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a block in Minecraft", "answer": "Chiseled Nether Bricks", "cleanedAnswer": "chiseled nether bricks", "tier": "deepcut", "reward": 1.0, "found": true, "niche": true, "formatOk": true}
+{"prompt": "Name a block in Minecraft", "answer": "Pumpkin stalk", "cleanedAnswer": "pumpkin stalk", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a country bigger than Mexico (by area)", "answer": "Sudan", "cleanedAnswer": "sudan", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a country bigger than Mexico (by area)", "answer": "Mali", "cleanedAnswer": "mali", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a country bigger than Mexico (by area)", "answer": "Mozambique", "cleanedAnswer": "mozambique", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a country bigger than Mexico (by area)", "answer": "Central African Republic", "cleanedAnswer": "central african republic", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a country bigger than Mexico (by area)", "answer": "Djibouti", "cleanedAnswer": "djibouti", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a country bigger than Mexico (by area)", "answer": "Mozambique", "cleanedAnswer": "mozambique", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a country bigger than Mexico (by area)", "answer": "Burkina Faso", "cleanedAnswer": "burkina faso", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a country bigger than Mexico (by area)", "answer": "Togo", "cleanedAnswer": "togo", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a country bigger than Mexico (by area)", "answer": "Grenada", "cleanedAnswer": "grenada", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a country bigger than Mexico (by area)", "answer": "Seychelles", "cleanedAnswer": "seychelles", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a country that borders Greece or Austria", "answer": "Albania", "cleanedAnswer": "albania", "tier": "rare", "reward": 0.5, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a country that borders Greece or Austria", "answer": "Serbia", "cleanedAnswer": "serbia", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a country that borders Greece or Austria", "answer": "Albania", "cleanedAnswer": "albania", "tier": "rare", "reward": 0.5, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a country that borders Greece or Austria", "answer": "Bulgaria", "cleanedAnswer": "bulgaria", "tier": "rare", "reward": 0.5, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a country that borders Greece or Austria", "answer": "Georgia", "cleanedAnswer": "georgia", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a country that borders Greece or Austria", "answer": "Serbia", "cleanedAnswer": "serbia", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a country that borders Greece or Austria", "answer": "Latvia", "cleanedAnswer": "latvia", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a country that borders Greece or Austria", "answer": "Serbia", "cleanedAnswer": "serbia", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a country that borders Greece or Austria", "answer": "Serbia", "cleanedAnswer": "serbia", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a country that borders Greece or Austria", "answer": "Serbia", "cleanedAnswer": "serbia", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a country that borders India by land or sea", "answer": "Burma", "cleanedAnswer": "burma", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a country that borders India by land or sea", "answer": "Bhutan", "cleanedAnswer": "bhutan", "tier": "rare", "reward": 0.5, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a country that borders India by land or sea", "answer": "Mauritania", "cleanedAnswer": "mauritania", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a country that borders India by land or sea", "answer": "Maldives", "cleanedAnswer": "maldives", "tier": "rare", "reward": 0.5, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a country that borders India by land or sea", "answer": "Mali", "cleanedAnswer": "mali", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a country that borders India by land or sea", "answer": "Brunei", "cleanedAnswer": "brunei", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a country that borders India by land or sea", "answer": "Maldives", "cleanedAnswer": "maldives", "tier": "rare", "reward": 0.5, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a country that borders India by land or sea", "answer": "Papua New Guinea", "cleanedAnswer": "papua new guinea", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a country that borders India by land or sea", "answer": "Bhutan", "cleanedAnswer": "bhutan", "tier": "rare", "reward": 0.5, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a country that borders India by land or sea", "answer": "Nepal", "cleanedAnswer": "nepal", "tier": "schooler", "reward": 0.0, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a country with the letter D in its name (like Canada)", "answer": "Burundi", "cleanedAnswer": "burundi", "tier": "rare", "reward": 0.5, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a country with the letter D in its name (like Canada)", "answer": "Democratic Republic of the Congo", "cleanedAnswer": "democratic republic of the congo", "tier": "rare", "reward": 0.5, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a country with the letter D in its name (like Canada)", "answer": "Democratic Republic of the Congo", "cleanedAnswer": "democratic republic of the congo", "tier": "rare", "reward": 0.5, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a country with the letter D in its name (like Canada)", "answer": "Comoros", "cleanedAnswer": "comoros", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a country with the letter D in its name (like Canada)", "answer": "Ghana", "cleanedAnswer": "ghana", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a country with the letter D in its name (like Canada)", "answer": "Guinea-Bissau", "cleanedAnswer": "guinea bissau", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a country with the letter D in its name (like Canada)", "answer": "Burkina Faso", "cleanedAnswer": "burkina faso", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a country with the letter D in its name (like Canada)", "answer": "Saint Helena", "cleanedAnswer": "saint helena", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a country with the letter D in its name (like Canada)", "answer": "Nauru", "cleanedAnswer": "nauru", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a country with the letter D in its name (like Canada)", "answer": "Grenada", "cleanedAnswer": "grenada", "tier": "rare", "reward": 0.5, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a fairy tale", "answer": "The White Snake", "cleanedAnswer": "the white snake", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a fairy tale", "answer": "The Story of Little Red Riding Hood", "cleanedAnswer": "the story of little red riding hood", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a fairy tale", "answer": "The Little Mermaid", "cleanedAnswer": "the little mermaid", "tier": "schooler", "reward": 0.0, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a fairy tale", "answer": "The Pied Piper of Hamelin", "cleanedAnswer": "the pied piper of hamelin", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a fairy tale", "answer": "The Frog Prince", "cleanedAnswer": "the frog prince", "tier": "schooler", "reward": 0.0, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a fairy tale", "answer": "The Fisherman and His Wife", "cleanedAnswer": "the fisherman and his wife", "tier": "deepcut", "reward": 1.0, "found": true, "niche": true, "formatOk": true}
+{"prompt": "Name a fairy tale", "answer": "The Story of Little Red Riding Hood", "cleanedAnswer": "the story of little red riding hood", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a fairy tale", "answer": "The Black Cat", "cleanedAnswer": "the black cat", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a fairy tale", "answer": "The King of the Mountain", "cleanedAnswer": "the king of the mountain", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a fairy tale", "answer": "The Story of King Midas", "cleanedAnswer": "the story of king midas", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a folder in an email inbox", "answer": "Drafts", "cleanedAnswer": "drafts", "tier": "plankton", "reward": 0.0, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a folder in an email inbox", "answer": "Sent", "cleanedAnswer": "sent", "tier": "plankton", "reward": 0.0, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a folder in an email inbox", "answer": "Sent", "cleanedAnswer": "sent", "tier": "plankton", "reward": 0.0, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a folder in an email inbox", "answer": "Attachments", "cleanedAnswer": "attachments", "tier": "deepcut", "reward": 1.0, "found": true, "niche": true, "formatOk": true}
+{"prompt": "Name a folder in an email inbox", "answer": "Junk Folder", "cleanedAnswer": "junk folder", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a folder in an email inbox", "answer": "Promo emails", "cleanedAnswer": "promo emails", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a folder in an email inbox", "answer": "Sent items", "cleanedAnswer": "sent items", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a folder in an email inbox", "answer": "Spam", "cleanedAnswer": "spam", "tier": "plankton", "reward": 0.0, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a folder in an email inbox", "answer": "Drafts", "cleanedAnswer": "drafts", "tier": "plankton", "reward": 0.0, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a folder in an email inbox", "answer": "Inbox New", "cleanedAnswer": "inbox new", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a job with median annual pay over $100,000 in the US", "answer": "Geophysical engineer", "cleanedAnswer": "geophysical engineer", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a job with median annual pay over $100,000 in the US", "answer": "Financial services manager", "cleanedAnswer": "financial services manager", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a job with median annual pay over $100,000 in the US", "answer": "Medical records technician", "cleanedAnswer": "medical records technician", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a job with median annual pay over $100,000 in the US", "answer": "Nuclear medicine technologist", "cleanedAnswer": "nuclear medicine technologist", "tier": "rare", "reward": 0.5, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a job with median annual pay over $100,000 in the US", "answer": "Radiology Technologist", "cleanedAnswer": "radiology technologist", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a job with median annual pay over $100,000 in the US", "answer": "Financial advisor", "cleanedAnswer": "financial advisor", "tier": "schooler", "reward": 0.0, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a job with median annual pay over $100,000 in the US", "answer": "Clinical trial coordinator", "cleanedAnswer": "clinical trial coordinator", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a job with median annual pay over $100,000 in the US", "answer": "Computer software architect", "cleanedAnswer": "computer software architect", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a job with median annual pay over $100,000 in the US", "answer": "General practice physician", "cleanedAnswer": "general practice physician", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a job with median annual pay over $100,000 in the US", "answer": "Surgical nurse", "cleanedAnswer": "surgical nurse", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a language written in the Latin alphabet", "answer": "Azerbaijani Kurdi", "cleanedAnswer": "azerbaijani kurdi", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a language written in the Latin alphabet", "answer": "Catalan", "cleanedAnswer": "catalan", "tier": "deepcut", "reward": 1.0, "found": true, "niche": true, "formatOk": true}
+{"prompt": "Name a language written in the Latin alphabet", "answer": "Tsonga", "cleanedAnswer": "tsonga", "tier": "deepcut", "reward": 1.0, "found": true, "niche": true, "formatOk": true}
+{"prompt": "Name a language written in the Latin alphabet", "answer": "Chichewa", "cleanedAnswer": "chichewa", "tier": "deepcut", "reward": 1.0, "found": true, "niche": true, "formatOk": true}
+{"prompt": "Name a language written in the Latin alphabet", "answer": "Tajik", "cleanedAnswer": "tajik", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a language written in the Latin alphabet", "answer": "Finnish Sign Language", "cleanedAnswer": "finnish sign language", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a language written in the Latin alphabet", "answer": "Ladino", "cleanedAnswer": "ladino", "tier": "deepcut", "reward": 1.0, "found": true, "niche": true, "formatOk": true}
+{"prompt": "Name a language written in the Latin alphabet", "answer": "Chamorro", "cleanedAnswer": "chamorro", "tier": "deepcut", "reward": 1.0, "found": true, "niche": true, "formatOk": true}
+{"prompt": "Name a language written in the Latin alphabet", "answer": "Kolouri", "cleanedAnswer": "kolouri", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a language written in the Latin alphabet", "answer": "Chuukese", "cleanedAnswer": "chuukese", "tier": "deepcut", "reward": 1.0, "found": true, "niche": true, "formatOk": true}
+{"prompt": "Name a movie James Cameron directed, wrote, or produced", "answer": "The Fall of the Roman Empire", "cleanedAnswer": "the fall of the roman empire", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a movie James Cameron directed, wrote, or produced", "answer": "The 10th Anniversary of The Abyss", "cleanedAnswer": "the 10th anniversary of the abyss", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a movie James Cameron directed, wrote, or produced", "answer": "The 12th Man", "cleanedAnswer": "the 12th man", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a movie James Cameron directed, wrote, or produced", "answer": "The Last Survivors", "cleanedAnswer": "the last survivors", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a movie James Cameron directed, wrote, or produced", "answer": "The Great White Shark", "cleanedAnswer": "the great white shark", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a movie James Cameron directed, wrote, or produced", "answer": "Titanic: A Love Story", "cleanedAnswer": "titanic a love story", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a movie James Cameron directed, wrote, or produced", "answer": "The Island of Dr. Moreau", "cleanedAnswer": "the island of dr moreau", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a movie James Cameron directed, wrote, or produced", "answer": "The Final Cut", "cleanedAnswer": "the final cut", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a movie James Cameron directed, wrote, or produced", "answer": "The Last Voyage of Commander Lancelot Hudson", "cleanedAnswer": "the last voyage of commander lancelot hudson", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a movie James Cameron directed, wrote, or produced", "answer": "The Abyss (1989)", "cleanedAnswer": "the abyss 1989", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a news organization", "answer": "Pengkuan", "cleanedAnswer": "pengkuan", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a news organization", "answer": "Albawaba", "cleanedAnswer": "albawaba", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a news organization", "answer": "Nexstar Media Group", "cleanedAnswer": "nexstar media group", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a news organization", "answer": "The Nation", "cleanedAnswer": "the nation", "tier": "rare", "reward": 0.5, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a news organization", "answer": "Cairo Independent Readers' Club", "cleanedAnswer": "cairo independent readers club", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a news organization", "answer": "The Daily Star", "cleanedAnswer": "the daily star", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a news organization", "answer": "Agrinews", "cleanedAnswer": "agrinews", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a news organization", "answer": "The Hindu", "cleanedAnswer": "the hindu", "tier": "rare", "reward": 0.5, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a news organization", "answer": "The New Times", "cleanedAnswer": "the new times", "tier": "deepcut", "reward": 1.0, "found": true, "niche": true, "formatOk": true}
+{"prompt": "Name a news organization", "answer": "Rural Voice", "cleanedAnswer": "rural voice", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a piece of furniture", "answer": "Kedai", "cleanedAnswer": "kedai", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a piece of furniture", "answer": "Hutch", "cleanedAnswer": "hutch", "tier": "deepcut", "reward": 1.0, "found": true, "niche": true, "formatOk": true}
+{"prompt": "Name a piece of furniture", "answer": "Pewlett chair", "cleanedAnswer": "pewlett chair", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a piece of furniture", "answer": "Porch swing", "cleanedAnswer": "porch swing", "tier": "deepcut", "reward": 1.0, "found": true, "niche": true, "formatOk": true}
+{"prompt": "Name a piece of furniture", "answer": "Bench with backrest", "cleanedAnswer": "bench with backrest", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a piece of furniture", "answer": "Bench", "cleanedAnswer": "bench", "tier": "schooler", "reward": 0.0, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a piece of furniture", "answer": "Papua table", "cleanedAnswer": "papua table", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a piece of furniture", "answer": "Wardrobe cabinet", "cleanedAnswer": "wardrobe cabinet", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a piece of furniture", "answer": "Stool", "cleanedAnswer": "stool", "tier": "schooler", "reward": 0.0, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a piece of furniture", "answer": "Chest of drawers", "cleanedAnswer": "chest of drawers", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a platform people use to listen to music (apps and services, not devices)", "answer": "Glo", "cleanedAnswer": "glo", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a platform people use to listen to music (apps and services, not devices)", "answer": "Audiokr", "cleanedAnswer": "audiokr", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a platform people use to listen to music (apps and services, not devices)", "answer": "Sunny FM", "cleanedAnswer": "sunny fm", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a platform people use to listen to music (apps and services, not devices)", "answer": "Bol", "cleanedAnswer": "bol", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a platform people use to listen to music (apps and services, not devices)", "answer": "Pandora Plus", "cleanedAnswer": "pandora plus", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a platform people use to listen to music (apps and services, not devices)", "answer": "Gigalove", "cleanedAnswer": "gigalove", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a platform people use to listen to music (apps and services, not devices)", "answer": "Mega", "cleanedAnswer": "mega", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a platform people use to listen to music (apps and services, not devices)", "answer": "Bee Music", "cleanedAnswer": "bee music", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a platform people use to listen to music (apps and services, not devices)", "answer": "Zoinks", "cleanedAnswer": "zoinks", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a platform people use to listen to music (apps and services, not devices)", "answer": "Guliver", "cleanedAnswer": "guliver", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a sci-fi movie (tagged Sci-Fi on IMDb, 1,000+ votes)", "answer": "The Time Machine", "cleanedAnswer": "the time machine", "tier": "rare", "reward": 0.5, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a sci-fi movie (tagged Sci-Fi on IMDb, 1,000+ votes)", "answer": "Paprika", "cleanedAnswer": "paprika", "tier": "rare", "reward": 0.5, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a sci-fi movie (tagged Sci-Fi on IMDb, 1,000+ votes)", "answer": "The Great Wall", "cleanedAnswer": "the great wall", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a sci-fi movie (tagged Sci-Fi on IMDb, 1,000+ votes)", "answer": "The Day After Tomorrow", "cleanedAnswer": "the day after tomorrow", "tier": "rare", "reward": 0.5, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a sci-fi movie (tagged Sci-Fi on IMDb, 1,000+ votes)", "answer": "Dawn of the Living Dead 2: Night of the Living Dead", "cleanedAnswer": "dawn of the living dead 2 night of the living dead", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a sci-fi movie (tagged Sci-Fi on IMDb, 1,000+ votes)", "answer": "The Fifth Element", "cleanedAnswer": "the fifth element", "tier": "schooler", "reward": 0.0, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a sci-fi movie (tagged Sci-Fi on IMDb, 1,000+ votes)", "answer": "The Secret of Kells", "cleanedAnswer": "the secret of kells", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a sci-fi movie (tagged Sci-Fi on IMDb, 1,000+ votes)", "answer": "Terra Nullius", "cleanedAnswer": "terra nullius", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a sci-fi movie (tagged Sci-Fi on IMDb, 1,000+ votes)", "answer": "The Lost World: Jurassic Park", "cleanedAnswer": "the lost world jurassic park", "tier": "rare", "reward": 0.5, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a sci-fi movie (tagged Sci-Fi on IMDb, 1,000+ votes)", "answer": "A Dark Star", "cleanedAnswer": "a dark star", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a sport played without a ball", "answer": "Ragtag", "cleanedAnswer": "ragtag", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a sport played without a ball", "answer": "Foul shoot", "cleanedAnswer": "foul shoot", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a sport played without a ball", "answer": "Tennis racquet golf", "cleanedAnswer": "tennis racquet golf", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a sport played without a ball", "answer": "Chowk", "cleanedAnswer": "chowk", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a sport played without a ball", "answer": "Spearfishing", "cleanedAnswer": "spearfishing", "tier": "deepcut", "reward": 1.0, "found": true, "niche": true, "formatOk": true}
+{"prompt": "Name a sport played without a ball", "answer": "Rope-tossing", "cleanedAnswer": "rope tossing", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a sport played without a ball", "answer": "Bicycle slalom", "cleanedAnswer": "bicycle slalom", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a sport played without a ball", "answer": "Pendulum wrestling", "cleanedAnswer": "pendulum wrestling", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a sport played without a ball", "answer": "Curling stone", "cleanedAnswer": "curling stone", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a sport played without a ball", "answer": "Jai alai", "cleanedAnswer": "jai alai", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a strait (a narrow sea passage between two landmasses)", "answer": "Minghui Strait", "cleanedAnswer": "minghui strait", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a strait (a narrow sea passage between two landmasses)", "answer": "Chesapeake Bay Cut", "cleanedAnswer": "chesapeake bay cut", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a strait (a narrow sea passage between two landmasses)", "answer": "Cape Verde Strait", "cleanedAnswer": "cape verde strait", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a strait (a narrow sea passage between two landmasses)", "answer": "Kara Strait", "cleanedAnswer": "kara strait", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a strait (a narrow sea passage between two landmasses)", "answer": "Bering Strait", "cleanedAnswer": "bering strait", "tier": "plankton", "reward": 0.0, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a strait (a narrow sea passage between two landmasses)", "answer": "Kongohai Strait", "cleanedAnswer": "kongohai strait", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a strait (a narrow sea passage between two landmasses)", "answer": "Strait of Magellan", "cleanedAnswer": "strait of magellan", "tier": "schooler", "reward": 0.0, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a strait (a narrow sea passage between two landmasses)", "answer": "Bab-el-Mandeb", "cleanedAnswer": "bab el mandeb", "tier": "rare", "reward": 0.5, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a strait (a narrow sea passage between two landmasses)", "answer": "St. George Strait", "cleanedAnswer": "st george strait", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a strait (a narrow sea passage between two landmasses)", "answer": "Briar Strait", "cleanedAnswer": "briar strait", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a subatomic particle", "answer": "Axion", "cleanedAnswer": "axion", "tier": "deepcut", "reward": 1.0, "found": true, "niche": true, "formatOk": true}
+{"prompt": "Name a subatomic particle", "answer": "Charmonium", "cleanedAnswer": "charmonium", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a subatomic particle", "answer": "Neutrino", "cleanedAnswer": "neutrino", "tier": "schooler", "reward": 0.0, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a subatomic particle", "answer": "Neutrino", "cleanedAnswer": "neutrino", "tier": "schooler", "reward": 0.0, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a subatomic particle", "answer": "Charmonium", "cleanedAnswer": "charmonium", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a subatomic particle", "answer": "D0", "cleanedAnswer": "d0", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a subatomic particle", "answer": "Neutrino", "cleanedAnswer": "neutrino", "tier": "schooler", "reward": 0.0, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a subatomic particle", "answer": "Higgs boson", "cleanedAnswer": "higgs boson", "tier": "tooclever", "reward": 0.0, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a subatomic particle", "answer": "Boson", "cleanedAnswer": "boson", "tier": "rare", "reward": 0.5, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a subatomic particle", "answer": "Neutrino", "cleanedAnswer": "neutrino", "tier": "schooler", "reward": 0.0, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a substance the human body produces", "answer": "Hepatic lipase", "cleanedAnswer": "hepatic lipase", "tier": "deepcut", "reward": 1.0, "found": true, "niche": true, "formatOk": true}
+{"prompt": "Name a substance the human body produces", "answer": "Cystatin C", "cleanedAnswer": "cystatin c", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a substance the human body produces", "answer": "Thymulin", "cleanedAnswer": "thymulin", "tier": "deepcut", "reward": 1.0, "found": true, "niche": true, "formatOk": true}
+{"prompt": "Name a substance the human body produces", "answer": "Protein c", "cleanedAnswer": "protein c", "tier": "deepcut", "reward": 1.0, "found": true, "niche": true, "formatOk": true}
+{"prompt": "Name a substance the human body produces", "answer": "Bile pigments", "cleanedAnswer": "bile pigments", "tier": "deepcut", "reward": 1.0, "found": true, "niche": true, "formatOk": true}
+{"prompt": "Name a substance the human body produces", "answer": "Hepcidin", "cleanedAnswer": "hepcidin", "tier": "deepcut", "reward": 1.0, "found": true, "niche": true, "formatOk": true}
+{"prompt": "Name a substance the human body produces", "answer": "Circadian rhythm protein Clock", "cleanedAnswer": "circadian rhythm protein clock", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a substance the human body produces", "answer": "Lactic acid", "cleanedAnswer": "lactic acid", "tier": "rare", "reward": 0.5, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a substance the human body produces", "answer": "Lactoferrin", "cleanedAnswer": "lactoferrin", "tier": "deepcut", "reward": 1.0, "found": true, "niche": true, "formatOk": true}
+{"prompt": "Name a substance the human body produces", "answer": "Thymosin", "cleanedAnswer": "thymosin", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a tennis player who has won a Grand Slam singles title", "answer": "Mikaela Shiffrin", "cleanedAnswer": "mikaela shiffrin", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a tennis player who has won a Grand Slam singles title", "answer": "Tania Rivas", "cleanedAnswer": "tania rivas", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a tennis player who has won a Grand Slam singles title", "answer": "Greta Niedermayer", "cleanedAnswer": "greta niedermayer", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a tennis player who has won a Grand Slam singles title", "answer": "Saskia de Wit", "cleanedAnswer": "saskia de wit", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a tennis player who has won a Grand Slam singles title", "answer": "Boris Becker", "cleanedAnswer": "boris becker", "tier": "schooler", "reward": 0.0, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a tennis player who has won a Grand Slam singles title", "answer": "Pierre-Olivier Leclerc", "cleanedAnswer": "pierre olivier leclerc", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a tennis player who has won a Grand Slam singles title", "answer": "Martina Navratilova", "cleanedAnswer": "martina navratilova", "tier": "schooler", "reward": 0.0, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a tennis player who has won a Grand Slam singles title", "answer": "Boris Becker", "cleanedAnswer": "boris becker", "tier": "schooler", "reward": 0.0, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a tennis player who has won a Grand Slam singles title", "answer": "Katarina Maleeva", "cleanedAnswer": "katarina maleeva", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a tennis player who has won a Grand Slam singles title", "answer": "Patty Fendrick", "cleanedAnswer": "patty fendrick", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a way to travel in or on water", "answer": "Paddleboard catamaran", "cleanedAnswer": "paddleboard catamaran", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a way to travel in or on water", "answer": "Paddle boat", "cleanedAnswer": "paddle boat", "tier": "schooler", "reward": 0.0, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a way to travel in or on water", "answer": "Gondola", "cleanedAnswer": "gondola", "tier": "rare", "reward": 0.5, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a way to travel in or on water", "answer": "Cutter", "cleanedAnswer": "cutter", "tier": "rare", "reward": 0.5, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name a way to travel in or on water", "answer": "Sled dog racing", "cleanedAnswer": "sled dog racing", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a way to travel in or on water", "answer": "Mokor", "cleanedAnswer": "mokor", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a way to travel in or on water", "answer": "Kajak", "cleanedAnswer": "kajak", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a way to travel in or on water", "answer": "Scooterboard", "cleanedAnswer": "scooterboard", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a way to travel in or on water", "answer": "Dolphins of St Vincent", "cleanedAnswer": "dolphins of st vincent", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name a way to travel in or on water", "answer": "Kayakboard", "cleanedAnswer": "kayakboard", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name an NBA team", "answer": "Denver Nuggets", "cleanedAnswer": "denver nuggets", "tier": "schooler", "reward": 0.0, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name an NBA team", "answer": "Charlotte Hornets", "cleanedAnswer": "charlotte hornets", "tier": "rare", "reward": 0.5, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name an NBA team", "answer": "Indiana Pacers", "cleanedAnswer": "indiana pacers", "tier": "rare", "reward": 0.5, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name an NBA team", "answer": "Denver Nuggets", "cleanedAnswer": "denver nuggets", "tier": "schooler", "reward": 0.0, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name an NBA team", "answer": "Phoenix Suns", "cleanedAnswer": "phoenix suns", "tier": "schooler", "reward": 0.0, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name an NBA team", "answer": "Baltimore Bullets", "cleanedAnswer": "baltimore bullets", "tier": "deepcut", "reward": 1.0, "found": true, "niche": true, "formatOk": true}
+{"prompt": "Name an NBA team", "answer": "Charlotte Hornets", "cleanedAnswer": "charlotte hornets", "tier": "rare", "reward": 0.5, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name an NBA team", "answer": "Boulder", "cleanedAnswer": "boulder", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name an NBA team", "answer": "Indiana Pacers", "cleanedAnswer": "indiana pacers", "tier": "rare", "reward": 0.5, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name an NBA team", "answer": "Los Angeles Lakers", "cleanedAnswer": "los angeles lakers", "tier": "plankton", "reward": 0.0, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name an animal that eats bugs (documented regular part of diet)", "answer": "African spotted antelope", "cleanedAnswer": "african spotted antelope", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name an animal that eats bugs (documented regular part of diet)", "answer": "Sri Lankan jungle mouse", "cleanedAnswer": "sri lankan jungle mouse", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name an animal that eats bugs (documented regular part of diet)", "answer": "Cape goshawk", "cleanedAnswer": "cape goshawk", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name an animal that eats bugs (documented regular part of diet)", "answer": "Banded ground squirrel", "cleanedAnswer": "banded ground squirrel", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name an animal that eats bugs (documented regular part of diet)", "answer": "Dromedary camel", "cleanedAnswer": "dromedary camel", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name an animal that eats bugs (documented regular part of diet)", "answer": "Rufous-bellied thrush", "cleanedAnswer": "rufous bellied thrush", "tier": "deepcut", "reward": 1.0, "found": true, "niche": true, "formatOk": true}
+{"prompt": "Name an animal that eats bugs (documented regular part of diet)", "answer": "Black-legged tick", "cleanedAnswer": "black legged tick", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name an animal that eats bugs (documented regular part of diet)", "answer": "Rat", "cleanedAnswer": "rat", "tier": "schooler", "reward": 0.0, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name an animal that eats bugs (documented regular part of diet)", "answer": "Reddish-bellied Cuckoo", "cleanedAnswer": "reddish bellied cuckoo", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name an animal that eats bugs (documented regular part of diet)", "answer": "Red-backed vulture", "cleanedAnswer": "red backed vulture", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name an animal whose name is exactly four letters long", "answer": "African dwarf crocodile", "cleanedAnswer": "african dwarf crocodile", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name an animal whose name is exactly four letters long", "answer": "Hoolock", "cleanedAnswer": "hoolock", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name an animal whose name is exactly four letters long", "answer": "Kipper", "cleanedAnswer": "kipper", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name an animal whose name is exactly four letters long", "answer": "Pimpernel", "cleanedAnswer": "pimpernel", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name an animal whose name is exactly four letters long", "answer": "Lan", "cleanedAnswer": "lan", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name an animal whose name is exactly four letters long", "answer": "Tulip", "cleanedAnswer": "tulip", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name an animal whose name is exactly four letters long", "answer": "Hypobrachypteryx", "cleanedAnswer": "hypobrachypteryx", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name an animal whose name is exactly four letters long", "answer": "Barnacle", "cleanedAnswer": "barnacle", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name an animal whose name is exactly four letters long", "answer": "Cockle", "cleanedAnswer": "cockle", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name an animal whose name is exactly four letters long", "answer": "Lar", "cleanedAnswer": "lar", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name an app or service for paying or sending money (like PayPal; banks and card networks don't count)", "answer": "Kakao Money", "cleanedAnswer": "kakao money", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name an app or service for paying or sending money (like PayPal; banks and card networks don't count)", "answer": "Kashpay", "cleanedAnswer": "kashpay", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name an app or service for paying or sending money (like PayPal; banks and card networks don't count)", "answer": "NexPay", "cleanedAnswer": "nexpay", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name an app or service for paying or sending money (like PayPal; banks and card networks don't count)", "answer": "B2B Money Transfer", "cleanedAnswer": "b2b money transfer", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name an app or service for paying or sending money (like PayPal; banks and card networks don't count)", "answer": "Tumelo", "cleanedAnswer": "tumelo", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name an app or service for paying or sending money (like PayPal; banks and card networks don't count)", "answer": "MoneyGram Express Check", "cleanedAnswer": "moneygram express check", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name an app or service for paying or sending money (like PayPal; banks and card networks don't count)", "answer": "MoneyPak", "cleanedAnswer": "moneypak", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name an app or service for paying or sending money (like PayPal; banks and card networks don't count)", "answer": "CashPap", "cleanedAnswer": "cashpap", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name an app or service for paying or sending money (like PayPal; banks and card networks don't count)", "answer": "Mondex", "cleanedAnswer": "mondex", "tier": "deepcut", "reward": 1.0, "found": true, "niche": true, "formatOk": true}
+{"prompt": "Name an app or service for paying or sending money (like PayPal; banks and card networks don't count)", "answer": "Cash2Cash", "cleanedAnswer": "cash2cash", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name something found in a bathroom", "answer": "Washbasin tap", "cleanedAnswer": "washbasin tap", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name something found in a bathroom", "answer": "Towel rack", "cleanedAnswer": "towel rack", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name something found in a bathroom", "answer": "Waste disposal unit", "cleanedAnswer": "waste disposal unit", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name something found in a bathroom", "answer": "Tiled mirror", "cleanedAnswer": "tiled mirror", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name something found in a bathroom", "answer": "Wall mount toilet paper holder", "cleanedAnswer": "wall mount toilet paper holder", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name something found in a bathroom", "answer": "Towel ring", "cleanedAnswer": "towel ring", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name something found in a bathroom", "answer": "Mop bucket", "cleanedAnswer": "mop bucket", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name something found in a bathroom", "answer": "Wall-mounted sink", "cleanedAnswer": "wall mounted sink", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name something found in a bathroom", "answer": "Washing machine", "cleanedAnswer": "washing machine", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name something found in a bathroom", "answer": "Towel warmer", "cleanedAnswer": "towel warmer", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name something that uses a filter (physical filters, not photo filters)", "answer": "Wastewater treatment plant", "cleanedAnswer": "wastewater treatment plant", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name something that uses a filter (physical filters, not photo filters)", "answer": "Copper filter", "cleanedAnswer": "copper filter", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name something that uses a filter (physical filters, not photo filters)", "answer": "Sedimentation tank", "cleanedAnswer": "sedimentation tank", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name something that uses a filter (physical filters, not photo filters)", "answer": "Waterfall filter", "cleanedAnswer": "waterfall filter", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name something that uses a filter (physical filters, not photo filters)", "answer": "Dairy separator", "cleanedAnswer": "dairy separator", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name something that uses a filter (physical filters, not photo filters)", "answer": "Gas separator filter", "cleanedAnswer": "gas separator filter", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name something that uses a filter (physical filters, not photo filters)", "answer": "Sewer vent filter", "cleanedAnswer": "sewer vent filter", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name something that uses a filter (physical filters, not photo filters)", "answer": "Magnetic separator", "cleanedAnswer": "magnetic separator", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name something that uses a filter (physical filters, not photo filters)", "answer": "Fog filter", "cleanedAnswer": "fog filter", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name something that uses a filter (physical filters, not photo filters)", "answer": "Thermal mass filter", "cleanedAnswer": "thermal mass filter", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name something you drink out of", "answer": "Stout mug", "cleanedAnswer": "stout mug", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name something you drink out of", "answer": "Pitaya glass", "cleanedAnswer": "pitaya glass", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name something you drink out of", "answer": "Coca-Cola bottle", "cleanedAnswer": "coca cola bottle", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name something you drink out of", "answer": "Starter pot", "cleanedAnswer": "starter pot", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name something you drink out of", "answer": "Milk bucket", "cleanedAnswer": "milk bucket", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name something you drink out of", "answer": "Champagne flute", "cleanedAnswer": "champagne flute", "tier": "schooler", "reward": 0.0, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name something you drink out of", "answer": "Pint glass", "cleanedAnswer": "pint glass", "tier": "schooler", "reward": 0.0, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name something you drink out of", "answer": "Biscuit tumbler", "cleanedAnswer": "biscuit tumbler", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name something you drink out of", "answer": "Bottle flag", "cleanedAnswer": "bottle flag", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name something you drink out of", "answer": "Cocktail glass", "cleanedAnswer": "cocktail glass", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name the capital city of a European country", "answer": "Podgorica", "cleanedAnswer": "podgorica", "tier": "rare", "reward": 0.5, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name the capital city of a European country", "answer": "Zagreb", "cleanedAnswer": "zagreb", "tier": "rare", "reward": 0.5, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name the capital city of a European country", "answer": "Prague", "cleanedAnswer": "prague", "tier": "schooler", "reward": 0.0, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name the capital city of a European country", "answer": "Prague", "cleanedAnswer": "prague", "tier": "schooler", "reward": 0.0, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name the capital city of a European country", "answer": "Vilnius", "cleanedAnswer": "vilnius", "tier": "rare", "reward": 0.5, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name the capital city of a European country", "answer": "Bratislava", "cleanedAnswer": "bratislava", "tier": "rare", "reward": 0.5, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name the capital city of a European country", "answer": "Göteborg", "cleanedAnswer": "goteborg", "tier": null, "reward": 0.0, "found": false, "niche": false, "formatOk": true}
+{"prompt": "Name the capital city of a European country", "answer": "Brussels", "cleanedAnswer": "brussels", "tier": "schooler", "reward": 0.0, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name the capital city of a European country", "answer": "Zagreb", "cleanedAnswer": "zagreb", "tier": "rare", "reward": 0.5, "found": true, "niche": false, "formatOk": true}
+{"prompt": "Name the capital city of a European country", "answer": "Pristina", "cleanedAnswer": "pristina", "tier": "rare", "reward": 0.5, "found": true, "niche": false, "formatOk": true}
