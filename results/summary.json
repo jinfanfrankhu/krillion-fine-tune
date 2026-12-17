@@ -63,26 +63,6 @@
     "formatOkRate": 1.0,
     "meanUniquePerPrompt": 0.92
   },
-  "checkpoint_1102/food": {
-    "numPrompts": 115,
-    "numSamples": 1150,
-    "meanReward": 0.07739130434782608,
-    "foundRate": 0.20434782608695654,
-    "nicheRate": 0.04434782608695652,
-    "notFoundRate": 0.7956521739130434,
-    "formatOkRate": 1.0,
-    "meanUniquePerPrompt": 0.9539130434782609
-  },
-  "checkpoint_1102/heldNonFood": {
-    "numPrompts": 30,
-    "numSamples": 300,
-    "meanReward": 0.16166666666666665,
-    "foundRate": 0.35333333333333333,
-    "nicheRate": 0.1,
-    "notFoundRate": 0.6466666666666666,
-    "formatOkRate": 1.0,
-    "meanUniquePerPrompt": 0.91
-  },
   "final/food": {
     "numPrompts": 115,
     "numSamples": 1150,

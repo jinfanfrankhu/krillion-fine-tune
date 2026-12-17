@@ -17,7 +17,6 @@ SEED = 1
 adapters = {
     "checkpoint_500": "/workspace/checkpoints/checkpoint-500",
     "checkpoint_1000": "/workspace/checkpoints/checkpoint-1000",
-    "checkpoint_1102": "/workspace/checkpoints/checkpoint-1102",
     "final": "/workspace/output/final_model",
 }
 
@@ -158,7 +157,6 @@ baseModel = AutoModelForCausalLM.from_pretrained(BASE_MODEL, dtype=torch.bfloat1
 
 model = PeftModel.from_pretrained(baseModel, adapters["checkpoint_500"], adapter_name="checkpoint_500")
 model.load_adapter(adapters["checkpoint_1000"], adapter_name="checkpoint_1000")
-model.load_adapter(adapters["checkpoint_1102"], adapter_name="checkpoint_1102")
 model.load_adapter(adapters["final"], adapter_name="final")
 model.eval()
 
